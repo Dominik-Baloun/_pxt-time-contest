@@ -147,16 +147,7 @@ basic.pause(interval * 1000)   // pauza v ms
 
 
 
-> Open this page at [https://tomaskazda.github.io/_pxt-time-contest/](https://tomaskazda.github.io/_pxt-time-contest/)
-
-## Use as Extension
-
-This repository can be added as an **extension** in MakeCode.
-
-* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/tomaskazda/_pxt-time-contest** and import
+> Open this page at [https://pslib-cz.github.io/_pxt-time-contest/](https://pslib-cz.github.io/_pxt-time-contest/)
 
 ## Edit this project
 
@@ -164,7 +155,7 @@ To edit this repository in MakeCode.
 
 * open [https://makecode.microbit.org/](https://makecode.microbit.org/)
 * click on **Import** then click on **Import URL**
-* paste **https://github.com/tomaskazda/_pxt-time-contest** and click import
+* paste **https://github.com/pslib-cz/_pxt-time-contest** and click import
 
 #### Metadata (used for search, rendering)
 
